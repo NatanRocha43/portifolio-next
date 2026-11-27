@@ -137,14 +137,14 @@ export const es: TranslationDictionary = {
       {
         id: 1,
         title: "Portal Digital & Ecosistema de Web Components",
-        company: "TIM Brasil",
+        company: "Gran Operadora de Telecomunicaciones (NDA)",
         role: "Front-End Specialist & Web Components Lead",
         period: "2023 — Presente",
         category: "Drupal DX8 & Web Components",
         summary:
-          "Liderazgo en la evolución y arquitectura front-end del portal corporativo de TIM Brasil, diseñando Web Components modulares con Stencil.js y asegurando estricta accesibilidad (WCAG).",
+          "Liderazgo en la evolución y arquitectura front-end de un portal corporativo de gran escala en el sector de telecomunicaciones, diseñando Web Components modulares con Stencil.js y asegurando estricta accesibilidad (WCAG).",
         challenge:
-          "Siendo uno de los mayores ecosistemas de telecomunicaciones de Latinoamérica, TIM requiere que decenas de flujos y productos operen con alta disponibilidad, tiempos de respuesta instantáneos y cumplimiento innegociable de accesibilidad para usuarios con discapacidades bajo estrictas regulaciones.",
+          "Siendo uno de los mayores ecosistemas digitales de telecomunicaciones de Latinoamérica, la operación requiere que decenas de flujos y productos funcionen con alta disponibilidad, tiempos de respuesta instantáneos y cumplimiento innegociable de accesibilidad para usuarios con discapacidades bajo estrictas regulaciones.",
         solution:
           "Diseñé e implementé una suite de Web Components encapsulados y reutilizables con Stencil.js, perfectamente orquestados en Drupal CMS con DX8. Establecí un flujo de trabajo basado en semántica HTML, tokens en SCSS, auditorías continuas con lectores de pantalla (NVDA/TalkBack) y optimización del camino crítico de renderizado.",
         results: [

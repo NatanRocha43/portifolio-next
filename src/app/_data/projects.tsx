@@ -6,7 +6,7 @@ export const projects: Project[] = [
   {
     id: 1,
     title: "Portal Digital & Ecossistema de Web Components",
-    company: "TIM Brasil",
+    company: "Grande Operadora de Telecomunicações (NDA)",
     role: "Front-End Specialist & Web Components Lead",
     period: "2023 — Presente",
     category: "Drupal DX8 & Web Components",
@@ -22,9 +22,9 @@ export const projects: Project[] = [
       "PHP",
     ],
     summary:
-      "Liderança na evolução e engenharia front-end do portal corporativo da TIM Brasil, concebendo Web Components modulares com Stencil.js e garantindo conformidade rigorosa com normas internacionais de acessibilidade (WCAG).",
+      "Liderança na evolução e engenharia front-end de um portal corporativo de grande escala no setor de telecomunicações, concebendo Web Components modulares com Stencil.js e garantindo conformidade rigorosa com normas internacionais de acessibilidade (WCAG).",
     challenge:
-      "Como um dos maiores ecossistemas digitais de telecomunicações da América Latina, a TIM exige que dezenas de jornadas e produtos operem sob altíssima disponibilidade, com tempo de resposta imperceptível e padrões inegociáveis de acessibilidade para usuários com deficiência visual, motora ou cognitiva, em conformidade com exigências regulatórias.",
+      "Como um dos maiores ecossistemas digitais de telecomunicações da América Latina, a operação exige que dezenas de jornadas e produtos funcionem sob altíssima disponibilidade, com tempo de resposta imperceptível e padrões inegociáveis de acessibilidade para usuários com deficiência visual, motora ou cognitiva, em conformidade com exigências regulatórias.",
     solution:
       "Arquitetei e implementei uma suíte de Web Components encapsulados e reutilizáveis utilizando Stencil.js, perfeitamente orquestrados no CMS Drupal com DX8. Estruturei um fluxo de desenvolvimento pautado em semântica HTML estrita, tokens de design em SCSS, auditorias contínuas de leitores de tela (NVDA/TalkBack) e otimização profunda do caminho crítico de renderização (Critical CSS e carregamento assíncrono).",
     results: [

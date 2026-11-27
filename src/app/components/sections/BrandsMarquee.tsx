@@ -4,7 +4,6 @@ import React, { useState, useMemo } from "react";
 import { useLanguage } from "../../context/LanguageContext";
 
 const BRANDS = [
-  "TIM",
   "MALWEE",
   "CARINHOSO",
   "CENCOSUD",
